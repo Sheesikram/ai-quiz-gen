@@ -1,0 +1,5 @@
+{
+  "name": "AI Quiz Generator from PDF",
+  "description": "An intelligent tool that reads any uploaded PDF document and automatically generates a set of multiple-choice questions based on its content. Ideal for students, educators, and professionals looking to create study materials or knowledge checks quickly.",
+  "requestFramePermissions": []
+}
